@@ -1,0 +1,14 @@
+{
+  "name": "tideline-equity-trend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "backtest": "node research/backtest.mjs --grid",
+    "bind": "node src/bind.mjs",
+    "bot": "node src/bot.mjs"
+  }
+}

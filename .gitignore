@@ -1,0 +1,6 @@
+.env
+*.log
+state/
+research/cache/
+transcripts*.tar.gz
+out/
